@@ -1,6 +1,6 @@
 cask "nullspot" do
-  version "0.2.1,202608220943"
-  sha256 "137b0c5a6bb7b994f429c7f9d9679165428af649b155b29679393c86bd4d33dd"
+  version "0.2.2,202608221026"
+  sha256 "ab52f67fd7c4c190455dae95d096b75e45b76394b8a4b01fc548f9924e3bcee2"
 
   url "https://github.com/michaelh03/NullSpot/releases/download/v#{version.csv.first}/NullSpot-#{version.csv.first}-#{version.csv.second}.dmg"
   name "NullSpot"

@@ -2,6 +2,10 @@
 
 User-facing release notes for the NullSpot Homebrew cask.
 
+## 0.2.2 - 2026-08-22
+
+- Fixed the `+` button on album and playlist rows in search doing nothing — it now adds all of the album's or playlist's tracks to your queue
+
 ## 0.2.1 - 2026-08-22
 
 - Fixed playback never starting — the player failed to register as a Spotify Connect device, so every play command was rejected and the app got stuck in a reconnect loop
